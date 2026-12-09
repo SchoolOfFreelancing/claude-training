@@ -10,7 +10,6 @@ The **Claude Freelancing Training** (also listed as *Claude Developer Training*)
 
 - **20 Hands-on Training Sessions:** Practical, project-driven learning focused on real-world freelance deliverables.
 - **Live Online, Instructor-Led:** Interactive live classes with **no pre-recorded training videos**.
-- **Guaranteed Minimum Income (GMI)*:** Career and freelance client-acquisition support (*subject to School Of Freelancing terms and conditions*).
 - **Credential Verification:** Official completion credentials verifiable through School Of Freelancing.
 
 ## Core Curriculum & Topics Covered
